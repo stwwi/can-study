@@ -1,0 +1,46 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "Project - Target 1 (AC5)",
+      "includePath": [
+        "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\Start",
+        "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\Library",
+        "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\User",
+        "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\System",
+        "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\Hardware",
+        "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门",
+        "C:\\Users\\21347\\AppData\\Local\\Keil_v5\\ARM\\ARMCLANG\\include",
+        "${workspaceFolder}/**"
+      ],
+      "defines": [
+        "USE_STDPERIPH_DRIVER",
+        "STM32F10X_MD",
+        "__CC_ARM",
+        "__arm__",
+        "__ARMCC_VERSION=5060960",
+        "__packed=__attribute__((packed))",
+        "__weak=__attribute__((weak))",
+        "__align(x)=",
+        "__IO=volatile"
+      ],
+      "compilerPath": "C:\\Users\\21347\\AppData\\Local\\Keil_v5\\ARM\\ARMCLANG\\bin\\armclang.exe",
+      "intelliSenseMode": "gcc-arm",
+      "cStandard": "c99",
+      "cppStandard": "c++11",
+      "browse": {
+        "path": [
+          "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\Start",
+          "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\Library",
+          "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\User",
+          "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\System",
+          "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门\\Hardware",
+          "E:\\baidunetdiskdownload\\CAN总线入门教程资料\\程序源码\\2026-8-21can入门",
+          "C:\\Users\\21347\\AppData\\Local\\Keil_v5\\ARM\\ARMCLANG\\include",
+          "${workspaceFolder}/**"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ]
+}
